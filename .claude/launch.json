@@ -4,7 +4,7 @@
     {
       "name": "thelake",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8765", "--directory", "/Users/toddsackmann/Projects/thelake"],
+      "runtimeArgs": ["-m", "http.server", "8765", "--directory", "."],
       "port": 8765
     }
   ]
