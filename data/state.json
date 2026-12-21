@@ -1,44 +1,8 @@
 {
-  "day": "2026-12-20",
-  "morning_done": true,
-  "afternoon_done": true,
-  "wind_alerts": [
-    {
-      "hour": 15,
-      "predicted_wind_mph": 11,
-      "predicted_gust_mph": 23,
-      "source": "openmeteo",
-      "checked": true
-    },
-    {
-      "hour": 16,
-      "predicted_wind_mph": 13,
-      "predicted_gust_mph": 26,
-      "source": "openmeteo",
-      "checked": true
-    },
-    {
-      "hour": 17,
-      "predicted_wind_mph": 13,
-      "predicted_gust_mph": 27,
-      "source": "openmeteo",
-      "checked": true
-    },
-    {
-      "hour": 18,
-      "predicted_wind_mph": 12,
-      "predicted_gust_mph": 26,
-      "source": "openmeteo",
-      "checked": true
-    },
-    {
-      "hour": 19,
-      "predicted_wind_mph": 10,
-      "predicted_gust_mph": 25,
-      "source": "openmeteo",
-      "checked": true
-    }
-  ],
-  "random_hour": 14,
+  "day": "2026-12-21",
+  "morning_done": false,
+  "afternoon_done": false,
+  "wind_alerts": [],
+  "random_hour": null,
   "random_done": false
 }
