@@ -15,28 +15,28 @@
       "predicted_wind_mph": 13,
       "predicted_gust_mph": 26,
       "source": "openmeteo",
-      "checked": false
+      "checked": true
     },
     {
       "hour": 17,
       "predicted_wind_mph": 13,
       "predicted_gust_mph": 27,
       "source": "openmeteo",
-      "checked": false
+      "checked": true
     },
     {
       "hour": 18,
       "predicted_wind_mph": 12,
       "predicted_gust_mph": 26,
       "source": "openmeteo",
-      "checked": false
+      "checked": true
     },
     {
       "hour": 19,
       "predicted_wind_mph": 10,
       "predicted_gust_mph": 25,
       "source": "openmeteo",
-      "checked": false
+      "checked": true
     }
   ],
   "random_hour": 14,
