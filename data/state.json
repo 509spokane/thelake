@@ -1,8 +1,44 @@
 {
-  "day": "2026-12-23",
-  "morning_done": false,
-  "afternoon_done": true,
-  "wind_alerts": [],
-  "random_hour": null,
+  "day": "2026-12-24",
+  "morning_done": true,
+  "afternoon_done": false,
+  "wind_alerts": [
+    {
+      "hour": 11,
+      "predicted_wind_mph": 15,
+      "predicted_gust_mph": 28,
+      "source": "openmeteo",
+      "checked": false
+    },
+    {
+      "hour": 12,
+      "predicted_wind_mph": 18,
+      "predicted_gust_mph": 32,
+      "source": "openmeteo",
+      "checked": false
+    },
+    {
+      "hour": 13,
+      "predicted_wind_mph": 16,
+      "predicted_gust_mph": 28,
+      "source": "openmeteo",
+      "checked": false
+    },
+    {
+      "hour": 14,
+      "predicted_wind_mph": 15,
+      "predicted_gust_mph": 30,
+      "source": "openmeteo",
+      "checked": false
+    },
+    {
+      "hour": 15,
+      "predicted_wind_mph": 11,
+      "predicted_gust_mph": 26,
+      "source": "openmeteo",
+      "checked": false
+    }
+  ],
+  "random_hour": 21,
   "random_done": false
 }
