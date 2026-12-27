@@ -488,3 +488,4 @@
 {"recorded_at":"2026-12-26T16:09:01.341Z","date":"2026-12-26","hour":8,"type":"morning_low","obs_time":"2026-12-26T16:08:47Z","temp_f":34.9,"wind_mph":0.7,"gust_mph":2.2,"wind_dir_deg":168,"humidity":10,"precip_today_in":0}
 {"recorded_at":"2026-12-26T20:42:44.996Z","date":"2026-12-26","hour":12,"type":"random","obs_time":"2026-12-26T20:42:28Z","temp_f":35.6,"wind_mph":0.7,"gust_mph":4.5,"wind_dir_deg":194,"humidity":10,"precip_today_in":0.15}
 {"recorded_at":"2026-12-27T00:29:11.932Z","date":"2026-12-26","hour":16,"type":"afternoon_high","obs_time":"2026-12-27T00:29:14Z","temp_f":34.9,"wind_mph":0.7,"gust_mph":4.5,"wind_dir_deg":186,"humidity":10,"precip_today_in":0.19}
+{"recorded_at":"2026-12-27T14:20:18.549Z","date":"2026-12-27","hour":6,"type":"morning_low","obs_time":"2026-12-27T14:20:08Z","temp_f":30.9,"wind_mph":0.4,"gust_mph":2.2,"wind_dir_deg":174,"humidity":10,"precip_today_in":0}
