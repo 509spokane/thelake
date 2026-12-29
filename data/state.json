@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "morning_done": true,
-  "afternoon_done": true,
+  "afternoon_done": false,
   "wind_alerts": [],
-  "random_hour": 10,
+  "random_hour": 20,
   "random_done": false
 }
